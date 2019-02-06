@@ -2,6 +2,7 @@ Welcome to the Cookie wiki!
 
 # Feature list
 
+ - [ ] Start proper semver
  - [ ] Better README.md
  - [ ] Create first release 1.0
  - [ ] Publish on Homebrew
