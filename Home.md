@@ -2,8 +2,8 @@ Welcome to the Cookie wiki!
 
 # Feature list
 
- - [ ] Start proper semver
- - [ ] Better README.md
+ - [x] Start proper semver
+ - [x] Better README.md
  - [ ] Create first release 1.0
  - [ ] Publish on Homebrew
  - [ ] Update underlying command line library
